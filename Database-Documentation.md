@@ -11,6 +11,7 @@
 * stress_lvl
 * anxiety_lvl
 * energy_lvl
+* mood
 * improvement
 
 # Community
@@ -18,11 +19,4 @@
 * host_uid
 * member_uid_array
 
-# Sharing
-* uid
-* friend_uid
-* min_thresh
-* max_thresh
-
-
-
+ 
