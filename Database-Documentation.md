@@ -20,7 +20,7 @@
 * member_uid_array
 
 # Goals
-* userID
+* uid
 * timestamp
 * category
 * name
