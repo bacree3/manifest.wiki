@@ -19,4 +19,14 @@
 * host_uid
 * member_uid_array
 
+# Goals
+* userID
+* timestamp
+* category
+* name
+* time
+* freq
+* notification
+* progress
+
  
