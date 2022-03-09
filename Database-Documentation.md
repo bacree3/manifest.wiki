@@ -3,6 +3,7 @@
 * uid
 * timestamp
 * category
+* title
 * message
 
 # DailyTracker
