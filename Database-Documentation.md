@@ -21,7 +21,7 @@
 * member_uid_array
 
 # Goals
-* uid
+* uid 
 * timestamp
 * category
 * name
@@ -29,5 +29,6 @@
 * freq
 * notification
 * progress
+* customHour
 
  
