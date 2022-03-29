@@ -6,7 +6,7 @@
 * title
 * message
 
-# DailyTracker
+# Checkin
 * uid
 * timestamp
 * stress_lvl
