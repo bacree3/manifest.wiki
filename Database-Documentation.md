@@ -31,4 +31,11 @@
 * progress
 * customHour
 
+#Prompted_Entries
+* uid
+* timestamp
+* q1
+* q2
+* q3
+
  
