@@ -34,6 +34,7 @@
 # Prompted_Entries
 * uid
 * timestamp
+* title
 * q1
 * q2
 * q3
