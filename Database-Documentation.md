@@ -29,7 +29,8 @@
 * freq
 * notification
 * progress
-* customHour
+* nfHour
+* nfMin
 
 # Prompted_Entries
 * uid
